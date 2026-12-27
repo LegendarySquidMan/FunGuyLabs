@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#010322">
+  <title>funguylabs.com — Domain for sale</title>
+  <meta name="description" content="The domain funguylabs.com is for sale. Contact the owner with an offer or a question.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Keep local previews out of the site's Analytics reports.
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      window.dataLayer.push(arguments);
+    }
+    if (['funguylabs.com', 'www.funguylabs.com'].includes(location.hostname)) {
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+      gtag('js', new Date());
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NTMGCFFN';
+      document.head.append(tag);
+    }
+  </script>
+  <script src="offer.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p>Domain for sale</p>
+      <h1>funguylabs<span>.</span>com</h1>
+    </header>
+
+    <form id="offer-form" aria-label="Make an offer or ask a question"
+          action="mailto:info@funguylabs.com" method="post" enctype="text/plain">
+      <div class="fields">
+        <label>
+          <input name="name" autocomplete="name" maxlength="100" placeholder=" " required pattern=".*\S.*">
+          <span>Name</span>
+        </label>
+        <label>
+          <input type="email" name="email" autocomplete="email" maxlength="254" placeholder=" " required>
+          <span>Email</span>
+        </label>
+        <label>
+          <input name="offer" maxlength="60" placeholder="Include the currency, e.g. USD">
+          <span>Offer amount (optional)</span>
+        </label>
+        <label>
+          <textarea name="message" rows="2" maxlength="1500" placeholder=" "></textarea>
+          <span>Message</span>
+        </label>
+      </div>
+
+      <button type="submit" aria-describedby="email-hint">
+        Make an offer
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 19 19 5M6 5h13v13"/>
+        </svg>
+      </button>
+      <span id="email-hint">Review and send in your email app.</span>
+      <noscript>Send your inquiry by email to info@funguylabs.com.</noscript>
+    </form>
+
+    <section id="handoff" hidden tabindex="-1" aria-label="Send your email">
+      <p id="instructions"></p>
+      <p>Send your email to <strong>info@funguylabs.com</strong>.</p>
+      <button type="button" id="copy">Copy message</button>
+      <textarea id="draft" aria-label="Message to copy" rows="5" readonly hidden></textarea>
+      <p role="status" id="copy-status"></p>
+    </section>
+  </main>
+  <div class="wave" aria-hidden="true"></div>
+</body>
+</html>
